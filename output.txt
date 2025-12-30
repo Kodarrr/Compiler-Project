@@ -1,0 +1,14 @@
+Declared variable x with value 5
+Declared variable y with value 10
+Declared variable a with value 9
+Declared variable b with value 10
+Declared variable z with value 90.0
+Declared variable i with default value 0
+For loop executed.
+A function has been declared!
+Function parameter has been declared.
+Function parameter has been declared.
+Declared variable result with value 7
+Function 'myFunction' called.
+While loop executed.
+

@@ -1,0 +1,21 @@
+int x = 5;
+int y = 10;
+int b=10;
+int a=9;
+double z=90.0;
+for(int i=0;i<=9) {x+y;}
+if(a>0){
+    printf("a is greater than 0);
+    }
+else if(a<=0){
+    printf("a is less than zero");
+    }
+func myFunction(int x, int y) {
+    int result = x + y;
+    return result;
+}
+myFunction(3, 4);
+while (b < 20) {
+    b = b + 2; 
+}
+
